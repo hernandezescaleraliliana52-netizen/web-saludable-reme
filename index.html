@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Remedial Web">
+    <meta name="author" content="Lilina Alejandra">
+    <meta name="keywords" content="sabor, consciente, recetas, saludables, cocina, bienestar">
+    <title>Sabor Consciente | Recetas y Nutrición</title>
+    <!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1 class="display-4 fw-bold">Sabor Consciente</h1>
+        <p class="lead">Recetas saludables — Proyecto Web</p>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navigation">
+        <button class="nav-btn" id="btnInicio" onclick="showSection('inicio', 'btnInicio')">Inicio</button>
+        <button class="nav-btn" id="btnRecetas" onclick="showSection('recetas', 'btnRecetas')">Recetas</button>
+        <button class="nav-btn" id="btnDetalle" onclick="showSection('detalle', 'btnDetalle')">Detalle</button>
+        <button class="nav-btn" id="btnAcerca" onclick="showSection('acerca', 'btnAcerca')">Acerca</button>
+        <button class="nav-btn" id="btnContacto" onclick="showSection('contacto', 'btnContacto')">Contacto</button>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main class="main-content">
+        <div id="contenedor" class="content-section">
+
+            <!-- INICIO -->
+            <section id="inicio" class="content-section-page p-4 bg-white rounded-3 shadow-sm mb-4" style="display: none;">
+                <h2 class="fw-bold mb-3 text-success">Bienvenido a Sabor Consciente</h2>
+
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <p class="lead">Explora cientos de recetas fáciles, rápidas y diseñadas para nutrirte sin complicaciones. ¡Tu bienestar comienza en la cocina!</p>
+                        <button class="btn btn-lg btn-success mt-3" onclick="showSection('recetas', 'btnRecetas')">Ver Recetas</button>
+                    </div>
+
+                    <div class="col-lg-5 mt-4 mt-lg-0 text-center">
+                        <img src="https://placehold.co/400x300/38a169/ffffff?text=Cocina+Sana" class="img-fluid rounded-3 shadow">
+                    </div>
+                </div>
+            </section>
+
+            <!-- RECETAS -->
+            <section id="recetas" class="content-section-page" style="display: none;">
+                <h2 class="fw-bold mb-4 text-success">Listado General de Recetas</h2>
+
+                <div class="row">
+                    <div class="col-12 col-lg-8">
+
+                        <div class="row row-cols-1 row-cols-md-2 g-4">
+
+                            <div class="col">
+                                <article class="card h-100 shadow-sm">
+                                    <img src="https://placehold.co/400x250/f6ad55/000000?text=Bowl+Verde" class="card-img-top">
+                                    <div class="card-body">
+                                        <h3 class="card-title text-dark fs-5">Bowl de Avena con Frutas</h3>
+                                        <p class="card-text text-muted small">Energía para la mañana.</p>
+                                        <button class="btn btn-sm btn-outline-success" onclick="showSection('detalle', 'btnDetalle')">Ver Receta</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col">
+                                <article class="card h-100 shadow-sm">
+                                    <img src="https://placehold.co/400x250/2d3748/ffffff?text=Pescado+Asado" class="card-img-top">
+                                    <div class="card-body">
+                                        <h3 class="card-title text-dark fs-5">Pescado al Horno con Vegetales</h3>
+                                        <p class="card-text text-muted small">Cena ligera.</p>
+                                        <button class="btn btn-sm btn-outline-success" onclick="showSection('detalle', 'btnDetalle')">Ver Receta</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-lg-4 mt-4 mt-lg-0">
+                        <aside class="aside-zone-to-hide">
+                            <h4 class="fw-bold mb-3 text-success">Publicidad y Tips</h4>
+                            <p>¡Compra tus ingredientes frescos en nuestra tienda recomendada!</p>
+                            <img src="https://placehold.co/300x150/d1e7dd/155724?text=ANUNCIO+ORGANICO" class="img-fluid rounded">
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DETALLE -->
+            <section id="detalle" class="content-section-page p-4 bg-white rounded-3 shadow-sm" style="display: none;">
+                <h2 class="fw-bold mb-4 text-success">Detalle: Bowl de Avena con Frutas</h2>
+
+                <div class="row g-4">
+                    <div class="col-12 col-lg-6">
+                        <img src="https://placehold.co/800x600/f6ad55/000000?text=Bowl+Final" class="img-fluid rounded-3 shadow">
+                        <p class="mt-3 text-muted small">Tiempo: 5 min | Dificultad: Muy Fácil</p>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <h3 class="fs-4 fw-bold mb-3">Ingredientes</h3>
+                        <ul>
+                            <li>1/2 taza de avena.</li>
+                            <li>1 taza de leche de almendras.</li>
+                            <li>Frutas frescas.</li>
+                            <li>Una cucharada de miel.</li>
+                        </ul>
+
+                        <h3 class="fs-4 fw-bold mt-4 mb-3">Instrucciones</h3>
+                        <ol>
+                            <li>Mezcla la avena y la leche.</li>
+                            <li>Calienta 90 segundos.</li>
+                            <li>Decora con frutas.</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ACERCA -->
+            <section id="acerca" class="content-section-page p-4 bg-white rounded-3 shadow-sm" style="display: none;">
+                <h2 class="fw-bold mb-3 text-success">Acerca de Nosotros</h2>
+                <p class="lead">Sabor Consciente es un proyecto dedicado a promover recetas saludables y sostenibles para mejorar tu bienestar.</p>
+                <p>Inspiramos a las personas a cocinar de forma fácil, rica y responsable con el planeta. Nuestro objetivo es ayudarte a comer mejor sin complicaciones.</p>
+            </section>
+
+            <!-- CONTACTO -->
+            <section id="contacto" class="content-section-page p-4 bg-white rounded-3 shadow-sm" style="display: none;">
+                <h2 class="fw-bold mb-3 text-success">Contacto</h2>
+
+                <div id="alert-message" class="alert d-none"></div>
+
+                <form id="contactForm" onsubmit="event.preventDefault(); handleContactSubmit();">
+                    <div class="mb-3">
+                        <label class="form-label">Nombre</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Correo</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Mensaje</label>
+                        <textarea class="form-control" rows="4" required></textarea>
+                    </div>
+
+                    <button class="btn btn-success">Enviar</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+</div> <!-- FIN DEL CONTAINER -->
+
+<!-- FOOTER FUERA DEL CONTAINER -->
+<footer class="footer">
+    <h3>UNIVERSIDAD TECNOLÓGICA DE LEÓN</h3>
+    <h4>INGENIERÍA EN TECNOLOGÍAS DE LA INFORMACIÓN E INNOVACIÓN DIGITAL</h4>
+    <h4>LEVN-401 / APLICACIONES WEB</h4>
+    <h4>AW_REMEDIAL Unidad 2</h4>
+    <h4>Liliana Alejandra</h4>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
